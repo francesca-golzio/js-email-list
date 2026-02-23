@@ -3,6 +3,7 @@ console.log('💙 all clear');
 
 /* collect data */
 const listEl = document.getElementById('list');
+let apiRandoMail = "https://flynn.boolean.careers/exercises/api/random/mail";
 let email;
 const generatedEmails = [];
 
@@ -12,7 +13,7 @@ const generatedEmails = [];
 for (let i = 0; i < 10; i++) {
 
   /* Recupero/Chiamo l'API */
-  fetch("https://flynn.boolean.careers/exercises/api/random/mail") //inserisci in costante
+  fetch(apiRandoMail)
 
   /* attivo la conversione in .json per permettere la comunicazione app-server */
   .then(response => response.json())
